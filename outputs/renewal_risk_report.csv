@@ -1,0 +1,28 @@
+,account_name,risk_tier,risk_score,explanation,contract_end,arr,csm,plan_tier
+1001,BrightPath Solutions,High,110,Risk Score: 110/100. API usage declined 38%; Active users dropped 33%; Using outdated v3.2.0 SDK (faces deprecation); 10 P1 tickets; 8 open tickets,2026-07-04,21000,Sarah Chen,Starter
+1003,Meridian Health,High,80,Risk Score: 80/100. API usage declined 37%; Using outdated v3.1.2 SDK (faces deprecation); 1 P1 ticket(s); 7 open tickets; CSM notes indicate medium risk,2026-06-12,193000,David Kim,Growth
+1008,Crescent Labs,High,75,"Risk Score: 75/100. 1 P1 ticket(s); NPS Detractor (score: 5); Negative comment: ""Fine for now but we're watching competitors closely....""; CSM notes indicate medium risk; Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-07-02,390000,James Okafor,Scale
+1010,TerraFirma Manufacturing,Medium,45,"Risk Score: 45/100. Using outdated v4.0.0 SDK (faces deprecation); CSM notes indicate medium risk; Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-07-10,438000,Priya Sharma,Scale
+1012,Quantum Commerce,High,90,"Risk Score: 90/100. Using outdated v4.0.0 SDK (faces deprecation); 4 open tickets; NPS Detractor (score: 6); Negative comment: ""Solid CMS but the pricing feels steep for what we get....""; CSM notes indicate medium risk",2026-06-18,93000,Emily Watson,Growth
+1015,Evergreen Media,Medium,45,"Risk Score: 45/100. Using outdated v4.0.0 SDK (faces deprecation); CSM notes indicate medium risk; Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-07-11,1330000,Priya Sharma,Enterprise
+1016,Northstar Logistics,Medium,35,"Risk Score: 35/100. CSM notes indicate medium risk; Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-06-30,115000,Emily Watson,Growth
+1023,Mosaic Digital,Low,10,Risk Score: 10/100. 1 P1 ticket(s),2026-07-10,35000,Carlos Mendez,Starter
+1024,Beacon Insurance,Low,0,Risk Score: 0/100. ,2026-06-28,285000,Sarah Chen,Scale
+1027,Cedar Hill Partners,Low,20,Risk Score: 20/100. NPS Detractor (score: 5),2026-06-27,645000,Priya Sharma,Enterprise
+1028,Arctic Fox Games,Medium,25,Risk Score: 25/100. NPS Detractor (score: 6),2026-06-26,119000,Anna Kowalski,Growth
+1032,Obsidian Data,Low,0,Risk Score: 0/100. ,2026-07-31,68000,James Okafor,Growth
+1036,Iron Bridge Capital,Low,15,"Risk Score: 15/100. Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-08-15,21000,Raj Patel,Starter
+1039,Redwood Health,Low,0,Risk Score: 0/100. ,2026-09-03,1654000,Sarah Chen,Enterprise
+1045,Windmill Energy,Low,0,Risk Score: 0/100. ,2026-08-19,27000,James Okafor,Starter
+1049,Fossil Creek Ranch,Low,0,Risk Score: 0/100. ,2026-08-21,1163000,David Kim,Enterprise
+1058,Magenta Health,Medium,35,"Risk Score: 35/100. NPS Detractor (score: 6); Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-08-22,22000,Sarah Chen,Starter
+1063,Canyon Edge Adventures,Low,0,Risk Score: 0/100. ,2026-09-08,283000,Sarah Chen,Scale
+1068,Keystone Education Group,Low,10,Risk Score: 10/100. 1 P1 ticket(s),2026-09-08,220000,Anna Kowalski,Scale
+1070,Mirage Digital Agency,Low,20,Risk Score: 20/100. NPS Detractor (score: 5),2026-08-06,117000,Sarah Chen,Growth
+1077,Comet Data Sciences,Low,20,Risk Score: 20/100. NPS Detractor (score: 4),2026-08-27,856000,Raj Patel,Enterprise
+1081,Daybreak Solar,Low,10,Risk Score: 10/100. 1 P1 ticket(s),2026-07-17,89000,Anna Kowalski,Growth
+1086,Starboard Ventures,Low,0,Risk Score: 0/100. ,2026-08-23,431000,Carlos Mendez,Scale
+1087,Quicksilver Payments,Low,15,"Risk Score: 15/100. Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-08-25,368000,Priya Sharma,Scale
+1090,Bluebell Organics,Low,15,"Risk Score: 15/100. Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-07-25,1317000,Anna Kowalski,Enterprise
+1094,Cloudbreak Surf Co,Low,15,"Risk Score: 15/100. Affected by product changes: REST API v2 deprecation (deadline April 30, 2026), Breaking change in SDK v4.2.0",2026-07-28,190000,Sarah Chen,Growth
+1102,Goldrush Fintech,Low,0,Risk Score: 0/100. ,2026-07-28,257000,Anna Kowalski,Scale
