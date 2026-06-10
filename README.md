@@ -38,10 +38,3 @@ An AI-powered analytics tool that predicts customer renewal risk by synthesizing
 ### Prerequisites
 - Python 3.9 or higher
 - Google Gemini API key (free at https://aistudio.google.com)
-
-### Steps
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/YOUR_USERNAME/renewal-risk-tool.git
-cd renewal-risk-tool
